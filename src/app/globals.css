@@ -18,6 +18,6 @@ body {
   /* background: linear-gradient(
     to right bottom, rgb(var(--background-start-rgb)), rgb(var(--background-end-rgb))
   ); */
-  background: url('/images/space_star.webp') no-repeat center fixed;
-  background-size: cover;
+  /* background: url('/images/space_star.webp') no-repeat center fixed; */
+  /* background-size: cover; */
 }

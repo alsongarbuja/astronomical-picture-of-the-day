@@ -1,4 +1,5 @@
 type Picture = {
+  alt: string;
   url: string;
   hdurl: string;
   title: string;

@@ -5,6 +5,14 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'apod.nasa.gov',
+      },
+      {
+        protocol: 'https',
+        hostname: 'science.nasa.gov',
+      },
+      {
+        protocol: 'https',
+        hostname: 'assets.science.nasa.gov',
       }
     ],
   }
