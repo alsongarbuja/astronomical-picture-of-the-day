@@ -29,5 +29,6 @@
   "devDependencies": {
     "eslint": "^9",
     "eslint-config-next": "16.0.1"
-  }
+  },
+  "packageManager": "pnpm@12.16.1"
 }
