@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { formatDate } from "@/lib/formatDate";
+import { cleanExplanation } from "@/lib/sanitize";
 
 interface ISingleImageDataProps {
   picture: Picture;
@@ -85,7 +86,7 @@ const SingleImageData = ({
           {picture?.title}
         </h2>
         <div
-          dangerouslySetInnerHTML={{ __html: picture?.explanation }}
+          dangerouslySetInnerHTML={{ __html: cleanExplanation(picture?.explanation) }}
           className="mt-5 max-w-prose text-[15px] leading-7 text-white/65 [&_a]:text-white [&_a]:underline [&_a]:underline-offset-2"
         />
         <div className="mt-8">
